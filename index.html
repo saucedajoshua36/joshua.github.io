@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joshua Sauceda | AI-Focused Fullstack Dev</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .hero-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: hidden; z-index: 0; }
+    .wave { position: absolute; width: 200%; height: 200%; background: radial-gradient(circle at center, rgba(255,255,255,0.15) 0%, transparent 70%); animation: drift 20s infinite linear; border-radius: 40%; }
+    .wave:nth-child(2) { animation-duration: 30s; background: radial-gradient(circle at center, rgba(255,255,255,0.1) 0%, transparent 80%); }
+    .wave:nth-child(3) { animation-duration: 40s; background: radial-gradient(circle at center, rgba(255,255,255,0.05) 0%, transparent 90%); }
+    @keyframes drift { 0% { transform: translate(-25%, -25%) rotate(0deg);} 50% { transform: translate(25%, 25%) rotate(180deg);} 100% { transform: translate(-25%, -25%) rotate(360deg);} }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-200 transition-colors duration-500">
+
+  <!-- Navbar -->
+  <header class="fixed w-full top-0 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm shadow z-50 transition-colors duration-500">
+    <nav class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="font-bold text-xl text-indigo-700 dark:text-indigo-400">JS</h1>
+      <ul class="flex space-x-6 items-center text-gray-700 dark:text-gray-300 font-medium">
+        <li><a href="#about" class="hover:text-indigo-600 dark:hover:text-indigo-400">About</a></li>
+        <li><a href="#skills" class="hover:text-indigo-600 dark:hover:text-indigo-400">Skills</a></li>
+        <li><a href="#contact" class="hover:text-indigo-600 dark:hover:text-indigo-400">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative min-h-screen flex flex-col justify-center items-center text-center bg-gradient-to-br from-indigo-600 to-purple-700 text-white px-6 overflow-hidden">
+    <div class="hero-bg"><div class="wave"></div><div class="wave"></div><div class="wave"></div></div>
+    <div class="relative z-10">
+      <h1 class="text-5xl md:text-6xl font-extrabold mb-4 fade-in">Joshua Sauceda</h1>
+      <p class="text-lg md:text-2xl font-light mb-8 fade-in">Freelancer • Dover, USA</p>
+      <a href="#about" class="px-6 py-3 bg-white text-indigo-700 rounded-full font-semibold shadow-lg hover:bg-gray-200 transition fade-in">Learn More</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 px-6 max-w-4xl mx-auto fade-in">
+    <h2 class="text-3xl font-bold text-center mb-8 text-gray-900 dark:text-white">About Me</h2>
+    <p class="text-lg leading-relaxed text-gray-700 dark:text-gray-300 text-center">
+      Over the past <span class="font-semibold">eight years</span>, I have dedicated my career to building intelligent, scalable, and human-centered software solutions that merge creativity with cutting-edge technology. 
+      As an <span class="font-semibold">AI-focused fullstack developer</span>, I enjoy designing applications that not only solve complex business problems but also deliver seamless user experiences across platforms.  
+      My professional journey has allowed me to master tools like <span class="font-semibold">React, Node.js, Next.js, FastAPI, Django, LangChain, LangGraph, and AWS</span>, and I’ve had the privilege of using these skills to create everything from advanced chatbots to enterprise-scale systems.  
+      I’m currently contributing at <a href="https://dev.edifyengine.com" target="_blank" class="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline">Edify Engine</a>, where we are pushing boundaries in educational technology through AI-powered solutions. 
+      What excites me most is the opportunity to work at the intersection of <span class="italic">innovation, empathy, and impact</span>—building tools that empower people and transform industries.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 bg-gray-100 dark:bg-gray-800 px-6 fade-in transition-colors duration-500">
+    <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-white">Skillset</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+      <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <div class="flex items-center space-x-3 mb-4">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" class="w-8 h-8" alt="React logo"/>
+          <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Frontend Development</h3>
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">
+          Expertise in building modern, responsive interfaces with <span class="font-semibold">React</span> and <span class="font-semibold">Next.js</span>, focusing on speed, accessibility, and delightful UX.
+        </p>
+      </div>
+
+      <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <div class="flex items-center space-x-3 mb-4">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" class="w-8 h-8" alt="Node.js logo"/>
+          <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Backend Engineering</h3>
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">
+          Skilled in <span class="font-semibold">Node.js</span>, <span class="font-semibold">FastAPI</span>, and <span class="font-semibold">Django</span>, creating reliable APIs and microservices for scalable applications.
+        </p>
+      </div>
+
+      <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <div class="flex items-center space-x-3 mb-4">
+          <i data-lucide="bot" class="w-8 h-8 text-indigo-600 dark:text-indigo-400"></i>
+          <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">AI & Chatbots</h3>
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">
+          Experienced in <span class="font-semibold">LangChain</span>, <span class="font-semibold">LangGraph</span>, and conversational AI frameworks, building intelligent assistants and custom LLM-driven workflows.
+        </p>
+      </div>
+
+      <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <div class="flex items-center space-x-3 mb-4">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" class="w-8 h-8" alt="AWS logo"/>
+          <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Cloud & Infrastructure</h3>
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">
+          Deploying and managing apps on <span class="font-semibold">AWS</span> with a focus on performance, reliability, and security in cloud-native environments.
+        </p>
+      </div>
+
+      <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <div class="flex items-center space-x-3 mb-4">
+          <i data-lucide="layers" class="w-8 h-8 text-indigo-600 dark:text-indigo-400"></i>
+          <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">System Design</h3>
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">
+          Architecting fullstack solutions that balance efficiency with maintainability, following best practices in software design and scalability.
+        </p>
+      </div>
+
+      <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <div class="flex items-center space-x-3 mb-4">
+          <i data-lucide="book-open" class="w-8 h-8 text-indigo-600 dark:text-indigo-400"></i>
+          <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Continuous Learning</h3>
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 text-sm">
+          Staying at the forefront of AI and fullstack development trends, continuously learning and applying new tools to deliver innovative solutions.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 max-w-4xl mx-auto text-center fade-in">
+    <h2 class="text-3xl font-bold mb-6 text-gray-900 dark:text-white">Contact</h2>
+    <p class="text-lg text-gray-700 dark:text-gray-300 mb-6">Interested in working together or just want to connect?</p>
+    <div class="space-y-4">
+      <p><strong>Email:</strong> <a href="mailto:saucedajoshua36@gmail.com" class="text-indigo-600 dark:text-indigo-400 hover:underline">saucedajoshua36@gmail.com</a></p>
+      <p><strong>Alt Email:</strong> <a href="mailto:joshuasauceda89@outlook.com" class="text-indigo-600 dark:text-indigo-400 hover:underline">joshuasauceda89@outlook.com</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 bg-gray-900 dark:bg-gray-950 text-gray-400 text-center text-sm fade-in transition-colors duration-500">
+    © <span id="year"></span> Joshua Sauceda. All rights reserved.
+  </footer>
+
+  <!-- JS -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.2, rootMargin: "0px 0px -50px 0px" };
+    const appearOnScroll = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+    faders.forEach(fader => appearOnScroll.observe(fader));
+
+    lucide.createIcons();
+  </script>
+</body>
+</html>
